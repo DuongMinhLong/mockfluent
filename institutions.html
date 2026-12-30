@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MockFluent cho trường, bootcamp &amp; trung tâm IT — Pilot 2 tuần</title>
+  <meta name="description" content="MockFluent là công cụ AI giả lập phỏng vấn tiếng Anh cho sinh viên và kỹ sư CNTT Việt Nam. Đề xuất pilot 2 tuần cho 15–30 học viên: luyện cá nhân, nhận góp ý tiếng Việt, báo cáo tổng hợp ẩn danh cho giảng viên.">
+  <meta name="theme-color" content="#081c2c">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#081c2c;--navy2:#0b2235;--navy3:#102c40;--panel:#0f293d;--mint:#25d6b2;--mint-dark:#0d8f7a;--mint-soft:#99f0db;--amber:#ffbd59;--paper:#f5f7f3;--paper2:#edf2ee;--ink:#0d2233;--text:#233642;--muted:#5f727d;--line:#d8e1db;--coral:#ff7d6b;--radius:24px;--display:"Sora","Segoe UI",system-ui,sans-serif;--body:"DM Sans","Segoe UI",system-ui,-apple-system,sans-serif;--shadow:0 26px 60px -28px rgba(5,26,40,.48)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--text);font-family:var(--body);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}h1,h2,h3,p{margin-top:0}a{color:inherit}em{font-style:normal}::selection{background:var(--mint);color:var(--navy)}
+    .container{width:min(1160px,calc(100% - 48px));margin-inline:auto}.skip{position:fixed;left:14px;top:-80px;z-index:99;background:var(--mint);color:var(--navy);padding:10px 16px;border-radius:10px;font-weight:700}.skip:focus{top:12px}:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+    .site-header{position:sticky;top:0;z-index:60;background:rgba(8,28,44,.9);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav-wrap{min-height:76px;display:flex;align-items:center;gap:28px}.brand{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.03em}.brand svg{width:34px;height:34px;flex:none}.brand-tag{font-family:var(--body);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint);border:1px solid rgba(37,214,178,.35);border-radius:20px;padding:2px 7px;line-height:1.5}
+    .main-nav{display:flex;gap:26px;margin-left:auto}.main-nav a{color:#b9cfda;text-decoration:none;font-size:13.5px;font-weight:600}.main-nav a:hover{color:#fff}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;border:0;border-radius:100px;padding:13px 22px;font-weight:700;font-size:14px;line-height:1.25;white-space:nowrap;transition:transform .18s,background .18s}.btn:hover{transform:translateY(-2px)}.btn-small{padding:10px 18px;font-size:12.5px}.btn-bright{background:var(--mint);color:#062b27;box-shadow:0 8px 24px -12px rgba(37,214,178,.7)}.btn-primary{background:var(--mint);color:#062b27;box-shadow:0 14px 32px -16px rgba(37,214,178,.8)}.btn-outline{border:1px solid rgba(255,255,255,.22);color:#e3f1f5;background:rgba(255,255,255,.05)}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;text-transform:uppercase;letter-spacing:.14em;font-size:10.5px;font-weight:700;color:var(--mint);margin-bottom:20px}.eyebrow.dark{color:var(--mint-dark)}.dot{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(37,214,178,.16)}
+    /* Hero */
+    .hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(1100px 650px at 88% 15%,#123d4c 0%,#092435 45%,var(--navy) 78%);padding:76px 0 42px}.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(143,217,215,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(143,217,215,.055) 1px,transparent 1px);background-size:62px 62px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.8),transparent 92%);pointer-events:none}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}.hero h1{font-family:var(--display);font-size:clamp(39px,4.8vw,64px);line-height:1.07;letter-spacing:-.048em;font-weight:600;color:#f7fbfd;margin-bottom:24px}.hero h1 span{color:var(--mint);display:block;margin-top:4px}.hero .lead{font-size:17px;line-height:1.72;color:#bdd3dd;max-width:590px;margin-bottom:30px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:24px}.fine{font-size:12px;color:#8fabb8;line-height:1.7;max-width:570px;margin:0}
+    .shot-wrap{position:relative;padding:12px;border-radius:22px;background:linear-gradient(150deg,rgba(37,214,178,.24),rgba(255,189,89,.15));box-shadow:0 35px 70px -28px rgba(0,0,0,.75);transform:rotate(1.2deg)}.shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid rgba(255,255,255,.16)}.shot-tag{position:absolute;left:-14px;bottom:28px;background:#f7fbfa;color:var(--ink);border-radius:12px;padding:10px 14px;box-shadow:0 18px 35px -20px rgba(0,0,0,.65);font-size:11px;line-height:1.45;max-width:250px}.shot-tag strong{display:block;font-family:var(--display);font-size:11.5px}.shot-caption{font-size:10.5px;color:#8fabb8;margin:16px 4px 0;text-align:center}
+    .hero-facts{position:relative;z-index:1;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}.hero-facts div{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 18px}.hero-facts strong{display:block;color:#f3fafc;font-family:var(--display);font-weight:600;font-size:13px;margin-bottom:3px}.hero-facts small{color:#91adb9;font-size:12px;line-height:1.55;display:block}
+    /* Sections */
+    .section{padding:92px 0}.section h2{font-family:var(--display);font-weight:600;letter-spacing:-.04em;line-height:1.13;color:var(--ink);font-size:clamp(32px,3.9vw,47px);margin-bottom:18px}.section h2 span{color:var(--mint-dark)}.lead{font-size:16px;color:#596e79;line-height:1.75;max-width:680px}.section-head{margin-bottom:42px;max-width:760px}
+    .problem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}.problem{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px 25px 23px}.num{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;font-family:var(--display);font-weight:700;font-size:11px;background:#dff5ef;color:#0e7f6c;margin-bottom:17px}.problem:nth-child(2) .num{background:#fff0d5;color:#a56412}.problem:nth-child(3) .num{background:#e2efff;color:#246fa9}.problem h3{font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:-.025em;color:var(--ink);line-height:1.42;margin-bottom:8px}.problem p{font-size:13.8px;color:#5a6f79;line-height:1.7;margin:0}
+    .how{background:var(--navy2);color:#fff}.how h2{color:#f5fbfd}.how h2 span{color:var(--mint)}.how .lead{color:#a9c2cf}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:36px}.step{background:rgba(255,255,255,.055);border:1px solid rgba(163,211,230,.15);border-radius:18px;padding:23px 21px;position:relative}.step b{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;background:rgba(37,214,178,.15);color:var(--mint);font-family:var(--display);font-size:11px;margin-bottom:16px}.step h3{font-family:var(--display);font-weight:600;font-size:16px;line-height:1.4;color:#f1f9fc;margin-bottom:8px}.step p{font-size:13px;color:#a9c2cf;line-height:1.68;margin:0}.how-note{margin-top:22px;padding:15px 18px;border:1px dashed rgba(153,240,219,.3);border-radius:13px;color:#b8d0da;font-size:12.5px;line-height:1.7}
+    /* Pilot offer */
+    .pilot{background:linear-gradient(180deg,#f5f7f3 0%,#edf3ef 100%)}.pilot-top{display:grid;grid-template-columns:1fr .9fr;gap:46px;align-items:start}.offer-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px 29px;box-shadow:0 24px 55px -42px rgba(13,34,51,.5)}.offer-badge{display:inline-flex;align-items:center;gap:7px;background:#dcf6ee;color:#086b5a;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:30px;padding:6px 11px;margin-bottom:15px}.offer-card h3{font-family:var(--display);font-size:23px;font-weight:600;color:var(--ink);letter-spacing:-.03em;line-height:1.3;margin-bottom:8px}.offer-card>p{font-size:13.8px;color:#596e79;line-height:1.7}.offer-price{display:flex;align-items:baseline;gap:10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:19px 0}.offer-price strong{font-family:var(--display);font-size:29px;color:var(--ink);letter-spacing:-.04em}.offer-price span{font-size:12px;color:var(--muted)}.offer-list{list-style:none;padding:0;margin:0 0 21px;display:grid;gap:10px}.offer-list li{display:flex;gap:9px;font-size:13.3px;line-height:1.58;color:#3e5662}.tick{color:#0d8f7a;font-weight:800;flex:none}.pilot-notes{display:grid;gap:13px;margin-top:24px}.pilot-note{display:flex;gap:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 20px}.pilot-note .ico{display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:#fff0d5;color:#965b0b;font-weight:800;font-size:13px;flex:none}.pilot-note h3{font-family:var(--display);font-size:14.5px;font-weight:600;margin:0 0 3px;color:var(--ink)}.pilot-note p{font-size:12.8px;line-height:1.65;color:#5a6f79;margin:0}.timeline{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:46px}.tl{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px 15px}.tl small{display:block;font-size:9.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--mint-dark);margin-bottom:8px}.tl strong{display:block;font-family:var(--display);font-size:12.5px;line-height:1.4;color:var(--ink);margin-bottom:5px}.tl span{display:block;font-size:11.5px;color:#657a84;line-height:1.55}.tl.warm{background:#fff9ec;border-color:#f1dcae}
+    /* Honesty */
+    .honesty{background:#fff}.honest-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:34px}.honest-box{border-radius:21px;padding:27px 28px;border:1px solid var(--line);background:#f9fbfa}.honest-box.next{background:#0c2639;border-color:rgba(153,240,219,.18);color:#d0e1e9}.honest-box h3{font-family:var(--display);font-size:19px;font-weight:600;letter-spacing:-.025em;color:var(--ink);margin-bottom:6px}.honest-box.next h3{color:#f5fbfd}.honest-box .sub{font-size:12.5px;color:#6a7e88;margin-bottom:18px}.honest-box.next .sub{color:#9ab7c4}.honest-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}.honest-list li{display:flex;gap:9px;font-size:13.4px;line-height:1.62;color:#3f5763}.honest-list li::before{content:"✓";color:#0d8f7a;font-weight:800;flex:none}.honest-box.next .honest-list li{color:#c6dbe4}.honest-box.next .honest-list li::before{content:"→";color:var(--amber)}.status-strip{display:flex;align-items:flex-start;gap:13px;background:#fff6e8;border:1px solid #f0dfc3;border-radius:15px;padding:16px 19px;margin-top:25px;color:#6d511c;font-size:12.8px;line-height:1.67}.status-strip strong{color:#543b0c}
+    /* Privacy & CTA */
+    .trust{background:var(--paper2)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}.trust-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px}.trust-card .ico{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#dff5ef;color:#0e7f6c;font-weight:800;margin-bottom:14px}.trust-card h3{font-family:var(--display);font-size:16px;font-weight:600;color:var(--ink);margin-bottom:6px}.trust-card p{font-size:13.1px;line-height:1.7;color:#5a6f79;margin:0}
+    .cta{background:radial-gradient(900px 500px at 84% 20%,#124354 0%,#0b2235 45%,var(--navy) 86%);color:#fff;padding:78px 0}.cta-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:54px;align-items:center}.cta h2{font-family:var(--display);font-weight:600;font-size:clamp(31px,3.7vw,46px);line-height:1.14;letter-spacing:-.04em;color:#f5fbfd;margin-bottom:17px}.cta h2 span{color:var(--mint)}.cta p{color:#afc8d3;font-size:15px;line-height:1.75;max-width:580px}.cta-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:25px}.cta-card{background:rgba(255,255,255,.06);border:1px solid rgba(162,212,228,.19);border-radius:21px;padding:25px 26px}.cta-card h3{font-family:var(--display);font-size:15px;font-weight:600;color:#f3fafc;margin-bottom:15px}.cta-card ol{margin:0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:item}.cta-card li{display:flex;gap:11px;font-size:13px;line-height:1.65;color:#bed4de;counter-increment:item}.cta-card li::before{content:counter(item);display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:rgba(37,214,178,.14);color:var(--mint);font-weight:700;font-size:10.5px;flex:none}
+    .site-footer{background:#061724;padding:36px 0;color:#9cb7c3}.foot{display:flex;justify-content:space-between;gap:25px;align-items:center;flex-wrap:wrap;font-size:12px}.foot-brand{display:inline-flex;align-items:center;gap:9px;color:#fff;font-family:var(--display);font-weight:700;font-size:17px;text-decoration:none}.foot-brand svg{width:28px;height:28px}.foot-links{display:flex;gap:20px;flex-wrap:wrap}.foot-links a{color:#b9d0db;text-decoration:none}.foot-links a:hover{color:var(--mint)}.foot small{display:block;color:#708d9b;font-size:10.8px;line-height:1.65;margin-top:4px}
+    @media(max-width:1000px){.hero-grid,.pilot-top,.cta-grid{grid-template-columns:1fr;gap:38px}.hero{padding-top:58px}.shot-wrap{max-width:700px;margin-inline:auto}.main-nav{display:none}.problem-grid{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}.timeline{grid-template-columns:repeat(3,1fr)}.honest-grid{grid-template-columns:1fr}.trust-grid{grid-template-columns:1fr}.section{padding:72px 0}.hero-facts{grid-template-columns:1fr}.hero-facts div{display:flex;gap:12px;align-items:baseline}.hero-facts small{display:inline}}
+    @media(max-width:600px){.container{width:min(100% - 32px,1160px)}.nav-wrap{gap:12px}.brand{font-size:19px}.brand-tag{display:none}.nav-wrap .btn{margin-left:auto;padding:9px 15px;font-size:11px}.h1{font-size:38px}.hero-actions .btn{width:100%}.hero h1{font-size:36px}.hero .lead{font-size:15.5px}.hero-facts div{display:block}.steps,.timeline{grid-template-columns:1fr}.shot-tag{left:4px;bottom:16px;max-width:230px}.cta-actions .btn{width:100%}.foot{align-items:flex-start;flex-direction:column}.offer-card,.honest-box{padding:22px 20px}.section h2{font-size:30px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua đến nội dung chính</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="MockFluent">
+      <svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#102c40"/><rect x="8" y="17" width="4" height="8" rx="2" fill="#25d6b2"/><rect x="14.5" y="11" width="4" height="20" rx="2" fill="#f6fbff"/><rect x="21" y="7" width="4" height="24" rx="2" fill="#25d6b2"/><rect x="27.5" y="14" width="4" height="14" rx="2" fill="#ffbd59"/></svg>
+      <span>MockFluent</span><span class="brand-tag">for institutions</span>
+    </a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <a href="#problem">Vấn đề</a><a href="#how">Cách hoạt động</a><a href="#pilot">Pilot 2 tuần</a><a href="#honesty">Hiện trạng</a><a href="#privacy">Riêng tư</a>
+    </nav>
+    <a class="btn btn-small btn-bright" href="index.html#practice">Mở demo người học <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow"><span class="dot"></span> Dành cho trường CNTT, bootcamp &amp; trung tâm nghề nghiệp</p>
+        <h1>Biết ai đã sẵn sàng phỏng vấn tiếng Anh. <span>Trước khi nhà tuyển dụng hỏi.</span></h1>
+        <p class="lead">MockFluent cho sinh viên và kỹ sư CNTT Việt Nam tự luyện trả lời phỏng vấn bằng tiếng Anh theo vai trò, nhận góp ý STAR rõ ràng bằng tiếng Anh và tiếng Việt. Giảng viên nhìn thấy nhóm mình đang yếu ở đâu để can thiệp đúng lúc.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#pilot">Xem đề xuất pilot 2 tuần <span aria-hidden="true">↓</span></a><a class="btn btn-outline" href="index.html#practice">Trải nghiệm bản demo thật <span aria-hidden="true">↗</span></a></div>
+        <p class="fine">Đề xuất pilot đầu tiên miễn phí cho 15–30 học viên. Không cần tích hợp LMS. Không hứa hẹn điểm số hay việc làm; chúng ta cùng đo lường thật.</p>
+      </div>
+      <div>
+        <div class="shot-wrap">
+          <img class="shot" src="assets/prototype-coach-crop.png" width="1340" height="980" alt="Ảnh chụp thật từ prototype MockFluent: câu hỏi phỏng vấn Backend bằng tiếng Anh, điểm số bốn trục và khung Coach tiếng Việt giải thích vì sao mất điểm.">
+          <div class="shot-tag"><strong>Ảnh chụp thật từ prototype</strong>Alex hỏi bằng tiếng Anh · scorecard bốn trục · Coach tiếng Việt giải thích ngay sau câu trả lời.</div>
+        </div>
+        <p class="shot-caption">Giao diện người học đã chạy thật · Ngày 27/12/2026 · Đang ở giai đoạn prototype trước khi mở rộng.</p>
+      </div>
+    </div>
+    <div class="container hero-facts">
+      <div><strong>Luyện cá nhân, không phán xét</strong><small>Mỗi sinh viên tự trả lời bằng micro hoặc gõ phím, lặp lại nhiều lần trước khi nói trước lớp.</small></div>
+      <div><strong>Tiếng Anh để đi làm, không chỉ để thi</strong><small>Câu hỏi về dự án, ownership, xung đột, deadline, sự cố và kết quả đo được.</small></div>
+      <div><strong>Góp ý bằng tiếng Việt</strong><small>Sinh viên hiểu vì sao câu trả lời thiếu sức thuyết phục và cần sửa đúng chỗ nào.</small></div>
+    </div>
+  </section>
+
+  <section class="section" id="problem">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow dark">Khoảng trống sau khi CV được duyệt</p><h2>Sinh viên giỏi kỹ thuật. <span>Nhưng có kể được câu chuyện của mình bằng tiếng Anh?</span></h2><p class="lead">Trong phỏng vấn với công ty sản phẩm, outsourcing hay đội ngũ toàn cầu, câu hỏi khó đôi khi không phải thuật toán. Đó là kể rõ mình đã làm gì, ra quyết định nào và tạo kết quả gì — bằng tiếng Anh, ngay lập tức.</p></div>
+      <div class="problem-grid">
+        <article class="problem"><div class="num">01</div><h3>Sinh viên biết làm, nhưng kể chuyện rời rạc</h3><p>Dự án nhóm bị kể thành danh sách công nghệ. Thiếu bối cảnh, thiếu phần “tôi chịu trách nhiệm gì”, thiếu con số chứng minh kết quả. Kiến thức kỹ thuật không được chuyển thành bằng chứng thuyết phục.</p></article>
+        <article class="problem"><div class="num">02</div><h3>Mock interview thật tốn thời gian và khó đều tay</h3><p>Giảng viên và cố vấn nghề nghiệp không thể ngồi nghe từng sinh viên luyện lại mười lần. Bạn bè thiếu thời gian, ngại góp ý thẳng hoặc chưa đủ kinh nghiệm phỏng vấn.</p></article>
+        <article class="problem"><div class="num">03</div><h3>Trung tâm khó thấy ai đang gặp khó ở đâu</h3><p>Điểm tiếng Anh tổng quát không cho biết sinh viên có biết biến dự án thành câu trả lời phỏng vấn hay không. Trong khi đó, ai cũng cần luyện riêng, lặp lại và an toàn để sai.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section how" id="how">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow">Vòng luyện tập</p><h2>Một buổi luyện. <span>Bốn tín hiệu được gọi tên.</span></h2><p class="lead">Người học chọn vai trò và kiểu buổi phỏng vấn. Alex — nhà phỏng vấn AI giả lập — hỏi câu hỏi gốc bằng tiếng Anh. Sau câu trả lời, người học nhận bảng góp ý và có thể luyện lại chính câu đó để thấy mình tiến bộ.</p></div>
+      <div class="steps">
+        <article class="step"><b>01</b><h3>Chọn vai trò &amp; vòng phỏng vấn</h3><p>Backend, Frontend hoặc Data Analyst. Quick pitch 3 câu, Technical behavioural 4 câu hoặc Full loop 5 câu. Ra đề bằng tiếng Anh.</p></article>
+        <article class="step"><b>02</b><h3>Trả lời bằng giọng nói hoặc gõ phím</h3><p>Không cần tài khoản. Sinh viên có thể nói vào micro trên Chrome/Edge hoặc gõ câu trả lời; chế độ gõ luôn hoạt động.</p></article>
+        <article class="step"><b>03</b><h3>Nhận scorecard &amp; Coach tiếng Việt</h3><p>Cấu trúc STAR, mức liên quan/bằng chứng, độ rõ ràng và delivery. Chỉ ra phần đã tốt, phần còn thiếu, từ đệm và gợi ý khung câu trả lời.</p></article>
+        <article class="step"><b>04</b><h3>Trả lời follow-up &amp; thử lại</h3><p>Alex hỏi đào sâu vào điểm yếu nhất. Người học sửa bài cũ, nộp lại và thấy điểm thay đổi. Tải báo cáo JSON để tự theo dõi.</p></article>
+      </div>
+      <p class="how-note"><strong>Minh bạch:</strong> phiên bản hiện tại là prototype chạy bằng bộ luật chấm điểm minh bạch, giọng đọc và nhận dạng giọng nói của trình duyệt. Chưa phải AI ngữ nghĩa hay chấm phát âm theo âm vị. Credit voice/LLM sẽ được dùng để nâng cấp lớp AI sau khi pilot chứng minh nhu cầu.</p>
+    </div>
+  </section>
+
+  <section class="section pilot" id="pilot">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow dark">Đề xuất hợp tác</p><h2>Pilot “Mock Interview Sprint” <span>2 tuần.</span></h2><p class="lead">Một đợt nhỏ, có đo lường trước–sau, đổi lại là phản hồi thật để chúng tôi cải thiện sản phẩm. Không yêu cầu nhà trường thay đổi chương trình hay tích hợp hệ thống.</p></div>
+      <div class="pilot-top">
+        <div class="offer-card">
+          <span class="offer-badge"><span class="dot" style="box-shadow:none"></span> Pilot đầu tiên · 15–30 học viên</span>
+          <h3>Sinh viên luyện đều hơn. Giảng viên có dữ liệu để hỗ trợ đúng người.</h3>
+          <p>Phù hợp với lớp CNTT năm 3–4, CLB IT, khóa học bootcamp hoặc lớp tiếng Anh định hướng nghề nghiệp. Sinh viên tham gia tự nguyện, ưu tiên từ đủ 18 tuổi.</p>
+          <div class="offer-price"><strong>Miễn phí</strong><span>cho đợt pilot đầu tiên · không kèm điều kiện mua</span></div>
+          <ul class="offer-list">
+            <li><span class="tick">✓</span><span>Khảo sát đầu vào &amp; đầu ra ẩn danh: tự tin, mức hữu ích, nhu cầu tiếp tục.</span></li>
+            <li><span class="tick">✓</span><span>Onboarding 15–20 phút và tài liệu hướng dẫn cho cả lớp.</span></li>
+            <li><span class="tick">✓</span><span>Mỗi sinh viên tự luyện tối thiểu 2 buổi, được khuyến khích làm lại câu yếu.</span></li>
+            <li><span class="tick">✓</span><span>Báo cáo tổng hợp ẩn danh cho giảng viên: tỷ lệ tham gia, điểm mạnh/yếu phổ biến, trích dẫn phản hồi đã được phép.</span></li>
+            <li><span class="tick">✓</span><span>Một buổi trao đổi kết quả để thống nhất cải tiến hoặc dừng.</span></li>
+          </ul>
+          <a class="btn btn-primary" href="mailto:founder@mockfluent.cloud?subject=MockFluent%20pilot%202%20tu%E1%BA%A7n%20cho%20l%E1%BB%9Bp%20CNTT&body=Xin%20ch%C3%A0o%2C%20t%C3%B4i%20quan%20t%C3%A2m%20pilot%20MockFluent.%20Ng%C3%A0nh%2Fl%E1%BB%9Bp%3A%20...%20S%E1%BB%91%20h%E1%BB%8Dc%20vi%C3%AAn%3A%20...%20Th%E1%BB%9Di%20gian%20d%E1%BB%B1%20ki%E1%BA%BFn%3A%20...%20%C4%90i%E1%BB%87n%20tho%E1%BA%A1i%2FZalo%3A%20...">Đặt buổi trao đổi 20 phút <span aria-hidden="true">↗</span></a>
+        </div>
+        <div>
+          <div class="pilot-notes">
+            <div class="pilot-note"><span class="ico">↔</span><div><h3>Nhà trường / trung tâm cần gì?</h3><p>Một đầu mối giảng viên hoặc cố vấn nghề nghiệp; cho phép gửi thư mời tới sinh viên tự nguyện; xác nhận quy trình dữ liệu nội bộ. Không cần cung cấp dữ liệu cá nhân của sinh viên cho MockFluent.</p></div></div>
+            <div class="pilot-note"><span class="ico">◎</span><div><h3>Chúng tôi đo cái gì?</h3><p>Số người bắt đầu, số người quay lại luyện, mức cải thiện khi làm lại cùng câu, mức tự tin trước–sau, mức hữu ích của góp ý và ý định trả phí. Báo cáo ghi rõ hạn chế mẫu nhỏ, không suy diễn quá mức.</p></div></div>
+            <div class="pilot-note"><span class="ico">◈</span><div><h3>Vì sao bắt đầu bằng pilot miễn phí?</h3><p>Chúng tôi đang pre-launch, chưa có khách hàng hay doanh thu. Pilot miễn phí giúp hai bên kiểm chứng giá trị thật trước khi bàn đến hợp đồng học kỳ sau. Kết quả có thể là “chưa đủ tốt” — và chúng tôi sẽ nói thẳng.</p></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="timeline" aria-label="Lịch pilot dự kiến 2 tuần">
+        <div class="tl"><small>Trước ngày 1</small><strong>Thống nhất phạm vi</strong><span>Chọn lớp, số sinh viên, đầu mối, lịch không trùng thi.</span></div>
+        <div class="tl warm"><small>Ngày 1</small><strong>Kickoff &amp; baseline</strong><span>Giới thiệu 15–20 phút. Khảo sát tự tin đầu vào. Mã ẩn danh.</span></div>
+        <div class="tl"><small>Ngày 2–4</small><strong>Luyện cá nhân</strong><span>Mỗi bạn làm ít nhất 2 buổi, tự chọn thời gian và nơi riêng tư.</span></div>
+        <div class="tl warm"><small>Ngày 5–7</small><strong>Làm lại câu yếu</strong><span>Dùng Try again để sửa bài, thấy điểm thay đổi. Khảo sát giữa đợt ngắn.</span></div>
+        <div class="tl"><small>Ngày 8–10</small><strong>Đo đầu ra</strong><span>Khảo sát tự tin, mức hữu ích, phỏng vấn nhóm nhỏ tùy chọn.</span></div>
+        <div class="tl warm"><small>Ngày 11–14</small><strong>Báo cáo &amp; quyết định</strong><span>Tổng hợp ẩn danh, họp kết quả, quyết định trả phí/dừng/điều chỉnh.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section honesty" id="honesty">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow dark">Minh bạch trước khi hợp tác</p><h2>Hôm nay có gì thật. <span>Và cái gì chưa có.</span></h2><p class="lead">Chúng tôi không có logo khách hàng hay con số người dùng để phô diễn. Đây là những gì bạn có thể tự kiểm tra ngay hôm nay và những gì còn là định hướng.</p></div>
+      <div class="honest-grid">
+        <div class="honest-box">
+          <h3>Đã chạy thật · 27/12/2026</h3><p class="sub">Working prototype chạy hoàn toàn trong trình duyệt của người học</p>
+          <ul class="honest-list">
+            <li>15 câu hỏi hành vi–kỹ thuật gốc cho 3 vai trò; 3 kiểu buổi luyện.</li>
+            <li>Giao diện tiếng Anh responsive desktop/mobile; hỏi câu bằng giọng trình duyệt.</li>
+            <li>Trả lời bằng micro hoặc gõ; chấm heuristic 4 trục; Coach tiếng Việt; follow-up theo lỗ hổng.</li>
+            <li>Thử lại giữ nguyên bài cũ; hiển thị điểm tăng/giảm; tải báo cáo JSON.</li>
+            <li>Kiểm thử tự động bằng Chromium đã chạy luồng trọn vẹn; không phát hiện lỗi JavaScript trên desktop/mobile. Chưa có sinh viên bên ngoài sử dụng.</li>
+          </ul>
+        </div>
+        <div class="honest-box next">
+          <h3>Chưa có / còn phải xây</h3><p class="sub">Không trình bày là đã có tính năng</p>
+          <ul class="honest-list">
+            <li>Chưa có AI ngữ nghĩa thật, giọng AI tự nhiên hay chấm phát âm theo âm vị.</li>
+            <li>Chưa có tài khoản lớp học, lưu tiến bộ trên cloud hay dashboard giảng viên tự động.</li>
+            <li>Chưa có khách hàng trả tiền, doanh thu, LOI hay testimonial đã kiểm chứng.</li>
+            <li>Chưa có kết quả học tập được đo trên sinh viên thật.</li>
+            <li>Định hướng sau pilot: dùng credit voice/LLM để nâng cấp trải nghiệm; chỉ xây báo cáo lớp khi có đủ nhu cầu và dữ liệu đồng ý.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="status-strip"><span aria-hidden="true">ⓘ</span><div><strong>Cam kết không phóng đại:</strong> MockFluent là công cụ luyện tập, không phải công cụ chấm điểm IELTS/CEFR chính thức, không phải quyết định tuyển dụng và không đảm bảo đậu phỏng vấn hay nhận offer. Báo cáo pilot sẽ nêu rõ cỡ mẫu nhỏ và phản hồi trái chiều nếu có.</div></div>
+    </div>
+  </section>
+
+  <section class="section trust" id="privacy">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow dark">Quyền riêng tư &amp; đạo đức</p><h2>Một nơi an toàn để sai. <span>Không phải phòng thi.</span></h2><p class="lead">Sinh viên cần được luyện trong môi trường riêng tư, biết rõ điều gì được ghi lại và có quyền rút khỏi đợt pilot bất cứ lúc nào.</p></div>
+      <div class="trust-grid">
+        <article class="trust-card"><div class="ico">01</div><h3>Mặc định ở lại trên máy người học</h3><p>Prototype hiện tại không có backend MockFluent, không analytics, không cookies. Câu trả lời nằm trong bộ nhớ trình duyệt; đóng tab là mất. Báo cáo JSON chỉ được tải xuống máy nếu người học chủ động bấm.</p></article>
+        <article class="trust-card"><div class="ico">02</div><h3>Dùng giọng nói của trình duyệt</h3><p>Khi chọn trả lời bằng micro, trình duyệt có thể gửi âm thanh đến dịch vụ nhận dạng giọng nói của nhà cung cấp trình duyệt (ví dụ Google trên Chrome). MockFluent không kiểm soát và không nhận được bản ghi đó. Chế độ gõ phím luôn có sẵn.</p></article>
+        <article class="trust-card"><div class="ico">03</div><h3>Dữ liệu pilot được ẩn danh</h3><p>Báo cáo cho giảng viên chỉ dùng mã giả, không có tên/thông tin liên hệ. Chỉ thu thập khảo sát và kết quả thực sự cần; không bán dữ liệu; xóa dữ liệu thô sau pilot khi không còn cần thiết. Sinh viên dưới 18 tuổi cần quy trình đồng ý riêng hoặc không tham gia đợt đầu.</p></article>
+      </div>
+      <p style="font-size:12.5px;color:#657a84;margin:24px 0 0;line-height:1.75">Đọc thêm <a href="privacy.html" style="color:var(--mint-dark);font-weight:700">Chính sách quyền riêng tư prototype</a> và <a href="terms.html" style="color:var(--mint-dark);font-weight:700">Điều khoản sử dụng</a>. Tài liệu pháp lý hiện là bản nháp cho prototype; sẽ được rà soát trước khi có hợp đồng thu phí hoặc xử lý dữ liệu quy mô lớn.</p>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-grid">
+      <div><p class="eyebrow"><span class="dot"></span> Bước tiếp theo</p><h2>Một lớp nhỏ. <span>Hai tuần. Một quyết định dựa trên dữ liệu thật.</span></h2><p>Nếu bạn phụ trách một lớp CNTT, CLB, bootcamp hoặc chương trình kỹ năng nghề nghiệp, hãy trao đổi 20 phút để xem pilot có phù hợp không. Nếu không phù hợp, chúng tôi sẽ nói thẳng.</p><div class="cta-actions"><a class="btn btn-primary" href="mailto:founder@mockfluent.cloud?subject=MockFluent%20pilot%202%20tu%E1%BA%A7n%20cho%20l%E1%BB%9Bp%20CNTT&body=Xin%20ch%C3%A0o%2C%20t%C3%B4i%20quan%20t%C3%A2m%20pilot%20MockFluent.%20Ng%C3%A0nh%2Fl%E1%BB%9Bp%3A%20...%20S%E1%BB%91%20h%E1%BB%8Dc%20vi%C3%AAn%3A%20...%20Th%E1%BB%9Di%20gian%20d%E1%BB%B1%20ki%E1%BA%BFn%3A%20...%20%C4%90i%E1%BB%87n%20tho%E1%BA%A1i%2FZalo%3A%20...">Gửi email đặt lịch <span aria-hidden="true">↗</span></a><a class="btn btn-outline" href="assets/mockfluent-pilot-brief.pdf" download>Tải đề xuất pilot (PDF) <span aria-hidden="true">↓</span></a><a class="btn btn-outline" href="index.html#practice">Tự thử bản demo <span aria-hidden="true">↗</span></a></div></div>
+      <div class="cta-card"><h3>Sau buổi trao đổi, hai bên cần thống nhất</h3><ol><li>Lớp/ngành nào, bao nhiêu sinh viên và thời gian phù hợp (tránh tuần thi).</li><li>Ai gửi thư mời và ai là đầu mối hỗ trợ sinh viên.</li><li>Quy trình dữ liệu, consent và cam kết không công khai tên cá nhân.</li><li>Mốc báo cáo kết quả và tiêu chí quyết định tiếp tục/dừng.</li></ol></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <div><a class="foot-brand" href="index.html"><svg viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#102c40"/><rect x="8" y="17" width="4" height="8" rx="2" fill="#25d6b2"/><rect x="14.5" y="11" width="4" height="20" rx="2" fill="#f6fbff"/><rect x="21" y="7" width="4" height="24" rx="2" fill="#25d6b2"/><rect x="27.5" y="14" width="4" height="14" rx="2" fill="#ffbd59"/></svg>MockFluent</a><small>Working prototype · Working name · Chưa có người dùng trả phí hay doanh thu.</small></div>
+    <nav class="foot-links" aria-label="Liên kết chân trang"><a href="index.html">Trang người học</a><a href="institutions.html">Cho tổ chức</a><a href="privacy.html">Quyền riêng tư</a><a href="terms.html">Điều khoản</a></nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MockFluent — Practice the English interview before it decides your offer</title>
+  <meta name="description" content="MockFluent is an AI voice interviewer for Vietnamese engineers targeting global teams. Answer realistic role-specific questions and get structured feedback on stories, relevance, clarity and delivery. Free working prototype in your browser.">
+  <meta name="theme-color" content="#081c2c">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="MockFluent home">
+      <svg class="brand-mark" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#0c2639"/><rect x="8" y="17" width="4" height="8" rx="2" fill="#25d6b2"/><rect x="14.5" y="11" width="4" height="20" rx="2" fill="#f6fbff"/><rect x="21" y="7" width="4" height="24" rx="2" fill="#25d6b2"/><rect x="27.5" y="14" width="4" height="14" rx="2" fill="#ffbd59"/></svg>
+      <span>MockFluent</span><span class="brand-tag">prototype</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#why">Why</a>
+      <a href="#how">How it works</a>
+      <a href="#practice">Mock interview</a>
+      <a href="#roadmap">Roadmap</a>
+    </nav>
+    <a class="btn btn-small btn-bright" href="#practice">Start practicing <span aria-hidden="true">↘</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-glow glow-a"></div>
+    <div class="hero-glow glow-b"></div>
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> AI interview practice for Vietnamese tech talent</p>
+        <h1>Practice the English interview <span>before it decides your offer.</span></h1>
+        <p class="lead">MockFluent is your on-demand AI voice interviewer. Answer realistic, role-specific questions and get structured feedback on your stories, relevance, clarity and delivery — in minutes, not after the rejection email.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary btn-large" href="#practice">Start a free mock interview <span aria-hidden="true">→</span></a>
+          <a class="text-link" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="trust-row" aria-label="Prototype facts">
+          <li><span class="tick" aria-hidden="true">✓</span> No signup</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Voice or typed answers</li>
+          <li><span class="tick" aria-hidden="true">✓</span> Nothing stored online</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-label="Illustrative MockFluent interview feedback preview">
+        <div class="ring ring-one"></div><div class="ring ring-two"></div>
+        <div class="voice-card">
+          <div class="vc-top"><div class="vc-interviewer"><span class="vc-avatar">A</span><div><strong>Alex</strong><small>AI interviewer · live prototype</small></div></div><span class="vc-live"><i></i>MOCK INTERVIEW</span></div>
+          <div class="vc-label">QUESTION · BEHAVIOURAL</div>
+          <p class="vc-question">“Tell me about a time you improved the performance of a system. What did you measure, and what changed?”</p>
+          <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="vc-answer"><span class="vc-mic" aria-hidden="true">●</span><div><small>YOUR ANSWER · LIVE TRANSCRIPT</small><p>“At my last company, our checkout API was getting slow under load, so I profiled the database queries…”</p></div></div>
+        </div>
+        <div class="float-feedback ff-one"><span class="ff-icon mint">↗</span><div><strong>Result quantified</strong><small>“cut p95 latency by 42%”</small></div></div>
+        <div class="float-feedback ff-two"><span class="ff-icon amber">✦</span><div><strong>STAR structure</strong><small>Situation · Task · Action · Result</small></div></div>
+        <div class="float-feedback ff-three"><span class="ff-icon blue">Aa</span><div><strong>Clarity signal</strong><small>2 filler words · steady pace</small></div></div>
+      </div>
+    </div>
+
+    <div class="container">
+      <ul class="outcome-strip">
+        <li><span>01</span><div><strong>Role-specific questions</strong><small>Backend, Frontend or Data Analyst behavioural rounds.</small></div></li>
+        <li><span>02</span><div><strong>Feedback you can act on</strong><small>See which story beat is missing and what to say instead.</small></div></li>
+        <li><span>03</span><div><strong>English practice, Vietnamese coach</strong><small>“Coach tiếng Việt” explains why you lost points and what to change.</small></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section why" id="why">
+    <div class="container why-grid">
+      <div>
+        <p class="eyebrow dark">The gap after the CV passes</p>
+        <h2>You know the answer. <em>Can you tell it in English under pressure?</em></h2>
+        <p class="section-lead">For many Vietnamese engineers, the hardest interview question is not an algorithm. It is telling a convincing story about their own work to a global hiring manager — in a second language, on the spot.</p>
+      </div>
+      <div class="why-cards">
+        <article><span class="why-icon">01</span><div><h3>The skill is there. The story arrives late.</h3><p>You can debug production in minutes, but “tell me about yourself” turns into a nervous list of technologies instead of a confident career narrative.</p></div></article>
+        <article><span class="why-icon">02</span><div><h3>Real mock interviews are expensive and hard to schedule.</h3><p>Human coaches are valuable, but you cannot practise with them every evening. You need a safe place to repeat the reps now.</p></div></article>
+        <article><span class="why-icon">03</span><div><h3>Generic AI chat does not feel like an interview.</h3><p>A blank chat box gives you no structure, no follow-up expectations and no rubric. MockFluent gives you a role, a question, a time feel and specific feedback.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how" id="how">
+    <div class="container">
+      <div class="section-head center"><p class="eyebrow dark">How it works</p><h2>Three moves. <em>One more confident answer.</em></h2></div>
+      <div class="how-grid">
+        <article class="how-card"><div class="how-num">01</div><div class="how-visual choose-visual"><div class="role-chip rc1">‹/› Backend</div><div class="role-chip rc2">‹› Frontend</div><div class="role-chip rc3">▥ Data Analyst</div></div><h3>Choose your target role &amp; round</h3><p>Start with a quick three-question pitch or run a deeper technical-behavioural loop.</p></article>
+        <article class="how-card"><div class="how-num">02</div><div class="how-visual speak-visual"><div class="speak-bubble">“Tell me about a time you owned a difficult problem…”</div><div class="speak-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><h3>Answer out loud — or type</h3><p>The interviewer asks in English. Use your microphone via Chrome/Edge or type your answer in the box. One thoughtful answer at a time.</p></article>
+        <article class="how-card"><div class="how-num">03</div><div class="how-visual score-visual"><div class="score-mini"><span>Structure</span><div><i style="width:82%"></i></div></div><div class="score-mini"><span>Relevance</span><div><i style="width:68%"></i></div></div><div class="score-mini"><span>Clarity</span><div><i style="width:76%"></i></div></div><div class="score-mini"><span>Delivery</span><div><i style="width:64%"></i></div></div></div><h3>Get a scorecard &amp; better next move</h3><p>See STAR coverage, role keywords, filler words, pacing cues and a suggested answer skeleton. Then try again stronger.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCORING FRAMEWORK -->
+  <section class="section framework" id="scoring">
+    <div class="container">
+      <div class="framework-head"><div><p class="eyebrow">The feedback framework</p><h2>Four signals interviewers notice.</h2></div><p>MockFluent’s prototype rubric turns one answer into a 100-point practice estimate. It is deliberately transparent: you can see exactly why you received each point and what to work on next.</p></div>
+      <div class="rubric-grid">
+        <article class="rubric-card"><div class="rubric-top"><span class="rubric-letter">S</span><span class="rubric-max">25 pts</span></div><h3>Structure &amp; storytelling</h3><p>Did you give context, state the task, describe your actions and land a result? This is the STAR check.</p></article>
+        <article class="rubric-card"><div class="rubric-top"><span class="rubric-letter">R</span><span class="rubric-max">25 pts</span></div><h3>Relevance &amp; evidence</h3><p>Did you address what this role cares about and support it with concrete actions, metrics or observable outcomes?</p></article>
+        <article class="rubric-card"><div class="rubric-top"><span class="rubric-letter">C</span><span class="rubric-max">25 pts</span></div><h3>Clarity &amp; concision</h3><p>Was it short enough to hold attention but detailed enough to be credible? Filler words and rambling cost points.</p></article>
+        <article class="rubric-card"><div class="rubric-top"><span class="rubric-letter">D</span><span class="rubric-max">25 pts</span></div><h3>Delivery &amp; expression</h3><p>With voice: approximate speaking pace and filler frequency. With typed text: an estimate based on phrasing and filler habits.</p></article>
+      </div>
+      <p class="rubric-caveat"><span aria-hidden="true">ⓘ</span> <strong>Prototype honesty:</strong> these are rule-based coaching estimates, not an official IELTS band score, a real recruiter’s judgement or a guarantee of hiring. An LLM adaptive interviewer and deeper pronunciation analysis are planned after validating this core loop.</p>
+    </div>
+  </section>
+
+  <!-- LIVE APP -->
+  <section class="section practice-section" id="practice">
+    <div class="container">
+      <div class="practice-intro">
+        <div><p class="eyebrow light">Live prototype · no signup</p><h2>Step into the interview room.</h2></div>
+        <p>Pick a role and a round. Answer one question at a time. Your scorecard appears beside you. This working demo runs entirely in your browser with no MockFluent account or server.</p>
+      </div>
+
+      <div class="app-shell" id="appShell">
+        <!-- SETUP VIEW -->
+        <section class="setup-view" id="setupView" aria-labelledby="setupTitle">
+          <div class="setup-main">
+            <div class="panel-kicker"><span class="kicker-dot"></span> Session setup</div>
+            <h3 id="setupTitle">Design your mock interview</h3>
+            <p class="setup-lead">Choose the job you are targeting. The questions change to match the role.</p>
+
+            <fieldset class="choice-group">
+              <legend>Target role</legend>
+              <div class="role-grid">
+                <label class="choice-card"><input type="radio" name="role" value="backend" checked><span class="choice-body"><span class="role-icon">{ }</span><strong>Backend Engineer</strong><small>APIs · databases · reliability</small></span></label>
+                <label class="choice-card"><input type="radio" name="role" value="frontend"><span class="choice-body"><span class="role-icon">‹/›</span><strong>Frontend Engineer</strong><small>UI · performance · accessibility</small></span></label>
+                <label class="choice-card"><input type="radio" name="role" value="data"><span class="choice-body"><span class="role-icon">▥</span><strong>Data Analyst</strong><small>SQL · insight · business impact</small></span></label>
+              </div>
+            </fieldset>
+
+            <fieldset class="choice-group">
+              <legend>Interview round</legend>
+              <div class="round-list">
+                <label class="round-card"><input type="radio" name="round" value="quick"><span><strong>Quick pitch</strong><small>3 questions · ~5 min · introduction, project &amp; motivation</small></span><em>Warm-up</em></label>
+                <label class="round-card"><input type="radio" name="round" value="technical" checked><span><strong>Technical behavioural</strong><small>4 questions · ~8 min · opening, scenarios &amp; motivation</small></span><em>Recommended</em></label>
+                <label class="round-card"><input type="radio" name="round" value="full"><span><strong>Full loop</strong><small>5 questions · ~10 min · opening, deep-dive, two scenarios &amp; motivation</small></span><em>Complete</em></label>
+              </div>
+            </fieldset>
+
+            <button class="btn btn-primary btn-large btn-wide" type="button" id="startInterview"><span aria-hidden="true">●</span> Enter interview room</button>
+            <p class="privacy-note"><span aria-hidden="true">⌂</span> <strong>Nothing is saved on a server.</strong> Typed answers stay in this tab. If you use the microphone, your browser’s speech recognition service converts speech to text.</p>
+          </div>
+          <aside class="setup-side">
+            <div class="interviewer-preview">
+              <div class="ip-top"><span class="ip-avatar">A</span><div><strong>Alex</strong><small>AI interviewer · browser voice</small></div><span class="ip-status"><i></i>Ready</span></div>
+              <div class="ip-label">SAMPLE QUESTION</div>
+              <p class="ip-question" id="setupSampleQuestion">“Tell me about a time you improved the performance or reliability of an API or database query.”</p>
+              <div class="ip-meta"><span>Behavioural</span><span>STAR method</span><span>60–120 sec</span></div>
+            </div>
+            <div class="setup-facts">
+              <h4>What you get in this session</h4>
+              <ul><li><span>✓</span> Role-specific interview questions, read aloud on supported browsers</li><li><span>✓</span> Voice or typed answer mode</li><li><span>✓</span> Instant scorecard out of 100 + a guided follow-up probe</li><li><span>✓</span> English coaching with a Vietnamese-language coach box</li><li><span>✓</span> Downloadable practice report as JSON</li></ul>
+            </div>
+            <div class="honest-chip"><span>Prototype note</span> Feedback uses transparent local heuristics. It does not yet use an LLM to improvise follow-ups or assess pronunciation phoneme-by-phoneme.</div>
+          </aside>
+        </section>
+
+        <!-- INTERVIEW VIEW -->
+        <section class="interview-view hidden" id="interviewView" aria-labelledby="questionText">
+          <div class="interview-topbar">
+            <div class="round-progress"><span id="qCounter">Question 1 of 4</span><div class="dot-progress" id="progressDots" aria-hidden="true"></div></div>
+            <div class="topbar-tags"><span id="qRoleLabel">Backend Engineer</span><span id="qRoundLabel">Technical behavioural</span></div>
+            <button class="exit-btn" type="button" id="exitSession">Exit session</button>
+          </div>
+
+          <div class="interview-grid">
+            <div class="interview-stage">
+              <div class="interviewer-bar">
+                <div class="ib-who"><span class="ip-avatar small">A</span><div><strong>Alex <em>· AI interviewer</em></strong><small id="interviewerState">Asking question 1…</small></div></div>
+                <button class="btn-audio" type="button" id="replayQuestion" title="Read the question aloud again"><span aria-hidden="true">◖))</span> Read aloud</button>
+              </div>
+
+              <div class="question-panel">
+                <div class="question-meta"><span id="qFocus">OWNERSHIP · IMPACT</span><span class="q-difficulty">BEHAVIOURAL</span></div>
+                <h3 id="questionText"></h3>
+                <p class="question-tip" id="questionTip"></p>
+              </div>
+
+              <div class="followup-box hidden" id="followupBox">
+                <div class="followup-kicker"><span class="fu-dot"></span> ALEX’S FOLLOW-UP <em id="followupLabel"></em></div>
+                <p id="followupText"></p>
+              </div>
+
+              <div class="answer-panel">
+                <div class="answer-head"><label for="answerInput">Your answer</label><div class="answer-tools"><span class="timer-pill" id="answerTimer">00:00</span><button type="button" class="mode-btn" id="micBtn"><span class="mic-dot"></span><span id="micLabel">Answer with voice</span></button></div></div>
+                <textarea id="answerInput" rows="7" placeholder="Type your answer in English, or use the microphone. A strong behavioural answer is usually 60–150 words." spellcheck="false"></textarea>
+                <p class="mic-hint" id="micHint"></p>
+                <div class="answer-foot"><span class="word-live" id="liveCount">0 words</span><span class="answer-privacy">Local scoring · no upload to MockFluent</span></div>
+                <div class="form-error" id="answerError" role="alert"></div>
+                <div class="answer-actions"><button class="btn btn-primary btn-score" type="button" id="scoreBtn">Score my answer <span aria-hidden="true">→</span></button><button class="btn btn-quiet-dark" type="button" id="sampleBtn">Try a sample answer</button></div>
+              </div>
+            </div>
+
+            <aside class="feedback-card" id="feedbackPanel" aria-live="polite">
+              <div class="feedback-placeholder" id="scorePlaceholder">
+                <div class="ph-ring">?</div>
+                <h4>Your scorecard will appear here.</h4>
+                <p>Finish an answer and press <strong>Score my answer</strong>. You’ll see four 25-point signals, what worked, and exactly what to sharpen.</p>
+                <div class="ph-bars"><span></span><span></span><span></span><span></span></div>
+              </div>
+              <div class="feedback-content hidden" id="feedbackContent"></div>
+              <div class="feedback-actions hidden" id="feedbackActions"><button class="btn btn-followup" type="button" id="followBtn"><span aria-hidden="true">↳</span> Answer a follow-up</button><button class="btn btn-bright" type="button" id="nextBtn">Next question <span aria-hidden="true">→</span></button><button class="btn btn-text-light" type="button" id="retryBtn">Try this answer again</button></div>
+            </aside>
+          </div>
+        </section>
+
+        <!-- REPORT VIEW -->
+        <section class="summary-view hidden" id="summaryView" aria-labelledby="summaryTitle"></section>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO -->
+  <section class="section who" id="who">
+    <div class="container who-grid">
+      <div>
+        <p class="eyebrow dark">Who it is for</p>
+        <h2>Built for the engineer behind the CV.</h2>
+        <p class="section-lead">MockFluent is for Vietnamese software engineers, career switchers and final-year IT students preparing for English-speaking interviews with outsourcing partners, product companies or global remote teams.</p>
+        <div class="honest-card"><span class="honest-label">Honest status · Dec 2026</span><h3>Working browser prototype. Zero invented traction.</h3><p>We have not launched to paying users yet. The next step is a small pilot with Vietnamese engineers and IT career communities to measure whether structured AI feedback improves answer confidence and interview performance.</p></div>
+      </div>
+      <div class="audience-list">
+        <article><span class="aud-num">01</span><div><h3>Junior &amp; mid-level engineers</h3><p>Practise explaining your projects in clear, confident English before a real recruiter asks.</p></div></article>
+        <article><span class="aud-num">02</span><div><h3>Freshers &amp; IT students</h3><p>Build a STAR story bank from coursework, internships and team projects instead of freezing at “tell me about yourself”.</p></div></article>
+        <article><span class="aud-num">03</span><div><h3>Career switchers</h3><p>Turn transferable experience into relevant, evidence-backed answers for a new technical role.</p></div></article>
+        <article><span class="aud-num">04</span><div><h3>IT bootcamps &amp; universities</h3><p>Planned later: cohort dashboards so career centres can support many students preparing for English interviews.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROADMAP -->
+  <section class="section roadmap" id="roadmap">
+    <div class="container">
+      <div class="section-head"><p class="eyebrow dark">Where we are going</p><h2>Earn the next version with real practice data.</h2></div>
+      <div class="roadmap-grid">
+        <article class="road-card built"><div class="road-status"><i></i>Built · working now</div><h3>The mock interview loop</h3><ul><li>Role-specific question bank for three tech tracks</li><li>Browser voice asks questions aloud; microphone dictation or typed answers</li><li>Local rubric: STAR, relevance, clarity, delivery estimate</li><li>Guided follow-up probe chosen from the weakest signal in your answer</li><li>English coaching + Vietnamese-language “Coach tiếng Việt” explanations</li><li>Retry the same question, keep your draft and compare scores</li><li>Downloadable JSON practice report</li></ul></article>
+        <article class="road-card next"><div class="road-status"><i></i>Next · pilot &amp; voice layer</div><h3>Make the coach feel alive</h3><ul><li>Pilot with Vietnamese engineers and measure answer confidence</li><li>Natural AI voice + real-time speech scoring through voice APIs</li><li>LLM semantic assessment + dynamic real-time follow-ups + personalised stronger rewrites</li><li>Vietnamese-specific error patterns: articles, tenses, fillers, pace</li><li>Personal STAR story bank, saved progress only with explicit consent</li></ul></article>
+        <article class="road-card later"><div class="road-status"><i></i>Later · after validation</div><h3>From practice to career outcomes</h3><ul><li>Personal STAR story bank and spaced repetition</li><li>Specialised rounds: system design explanation, QA, DevOps, data</li><li>IT bootcamp / university cohort dashboards</li><li>Optional human coach review marketplace</li><li>Track job outcomes with user permission</li></ul></article>
+      </div>
+      <div class="credit-note"><span class="cn-icon" aria-hidden="true">✦</span><div><h3>Why startup credits matter to MockFluent</h3><p>One person can build the experience. One person cannot pay enterprise inference bills alone. Voice-AI and cloud credits would fund realistic interviewer voices, low-latency speech recognition, LLM follow-ups, pronunciation feedback and usage for a pilot with real Vietnamese engineers.</p></div></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-wrap">
+    <div class="footer-brand"><a class="brand light" href="#top"><svg class="brand-mark" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#102c40"/><rect x="8" y="17" width="4" height="8" rx="2" fill="#25d6b2"/><rect x="14.5" y="11" width="4" height="20" rx="2" fill="#f6fbff"/><rect x="21" y="7" width="4" height="24" rx="2" fill="#25d6b2"/><rect x="27.5" y="14" width="4" height="14" rx="2" fill="#ffbd59"/></svg><span>MockFluent</span></a><p>Practice the English interview. Before it decides your offer.</p></div>
+    <div class="footer-note"><p>Working prototype · Working name pending domain &amp; trademark checks.</p><p class="footer-links"><a href="institutions.html">For IT schools &amp; bootcamps</a><span aria-hidden="true">·</span><a href="privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="terms.html">Terms</a></p><p>© 2026 MockFluent. Built with free, open web technology. No invented users or testimonials.</p></div>
+    <a class="back-top" href="#top">Back to top ↑</a>
+  </div>
+</footer>
+<noscript><div style="padding:20px;background:#ffe8d9;color:#7a2e14;text-align:center;font-weight:600">MockFluent’s mock interview needs JavaScript. Enable it in your browser to run the local prototype.</div></noscript>
+<script src="questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
