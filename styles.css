@@ -46,7 +46,7 @@ em{font-style:italic}
 .brand{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:-.03em}
 .brand-mark{width:34px;height:34px;flex:none}
 .brand-tag{font-family:var(--body);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--mint);border:1px solid rgba(37,214,178,.35);border-radius:20px;padding:2px 7px;line-height:1.5}
-.main-nav{display:flex;gap:30px;margin-left:auto}
+.main-nav{display:flex;gap:22px;margin-left:auto}
 .main-nav a{color:#b9cfda;text-decoration:none;font-size:13.5px;font-weight:600;position:relative;padding:4px 0}
 .main-nav a::after{content:"";position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--mint);transition:width .2s}
 .main-nav a:hover{color:#fff}.main-nav a:hover::after{width:100%}
